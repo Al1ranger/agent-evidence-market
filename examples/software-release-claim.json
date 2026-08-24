@@ -1,0 +1,1 @@
+{"claim_id":"release-v2","statement":"Example project released version 2.0","domain":"software-release","allowed_types":["OFFICIAL_RELEASE","PACKAGE_REGISTRY","CHANGELOG"],"min_authorities":2,"min_types":2}
